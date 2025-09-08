@@ -1,8 +1,75 @@
-# Getting Started with Create React App
+# 🌦️ Dynamic Weather App with Country-Specific Backgrounds
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A beautiful, interactive weather application built with React and TypeScript that features dynamic background videos based on both weather conditions and country locations.
 
-## Available Scripts
+![Weather App Preview](https://img.shields.io/badge/React-18.x-blue) ![TypeScript](https://img.shields.io/badge/TypeScript-4.9-blue) ![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3.4-blue) ![GSAP](https://img.shields.io/badge/GSAP-3.13-green)
+
+## ✨ Features
+
+### 🌍 **Dynamic Background Videos**
+- **Weather-based backgrounds**: Videos change based on current weather conditions (sunny, rainy, cloudy, etc.)
+- **Country-specific backgrounds**: Over 20 countries with unique landscape videos
+- **Smooth transitions**: GSAP-powered animations between video changes
+- **Intelligent fallbacks**: Gradient backgrounds if videos fail to load
+
+### 🎛️ **Interactive Controls**
+- **Video Toggle**: Switch between weather-based and country-specific background videos
+- **Search Functionality**: Search for any city worldwide
+- **Geolocation Support**: Automatically detects user's location
+- **Responsive Design**: Works seamlessly on all device sizes
+
+### 🌤️ **Weather Features**
+- **Current Weather**: Real-time temperature, feels-like, humidity, and wind speed
+- **7-Day Forecast**: Extended weather predictions with daily highs and lows
+- **Weather Icons**: Dynamic icons that match current conditions
+- **Particle Effects**: Animated particles that respond to weather conditions
+
+### 🎨 **Visual Enhancements**
+- **Glassmorphism UI**: Modern backdrop blur effects
+- **Smooth Animations**: GSAP-powered transitions and entrance effects
+- **Custom Gradients**: Color schemes that match weather/country themes
+- **Task Management**: Built-in task list with interactive features
+
+## 🚀 Technologies Used
+
+- **Frontend Framework**: React 19.1.1 with TypeScript
+- **Styling**: Tailwind CSS 3.4 with custom configurations
+- **Animations**: GSAP 3.13 for smooth transitions
+- **Icons**: Lucide React for modern, clean icons
+- **API**: Weather API integration for real-time data
+- **Build Tool**: React Scripts 5.0.1
+- **Development**: PostCSS for CSS processing
+
+## 📱 Supported Countries
+
+The app includes custom background videos for:
+
+### 🇪🇺 Europe
+- Sweden, Norway, France, United Kingdom, Germany, Italy, Spain
+
+### 🌎 North America  
+- United States, Canada, Mexico
+
+### 🌏 Asia
+- Japan, China, India, South Korea, Thailand
+
+### 🌊 Oceania
+- Australia, New Zealand
+
+### 🌍 Africa
+- South Africa, Egypt
+
+### 🌎 South America
+- Brazil, Argentina
+
+### 🏜️ Middle East
+- United Arab Emirates, Turkey
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 16.x or higher
+- npm or yarn package manager
 
 In the project directory, you can run:
 
